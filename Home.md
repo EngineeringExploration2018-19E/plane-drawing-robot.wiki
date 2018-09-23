@@ -90,8 +90,11 @@ TRS drawbot :- Tip(left), Ring (right), sleeve(ground).
 This 3 wired protocol is all the we need to drive the drawbot.
 
 
-Parts required :- Paper, pen, mini clipboard, standoffs, audio jack, cable clips, super lock tapes, aluminium offset angle, battery case, screws & hardware, AA batteries, rubber feet, aluminium flat board, audio cables, power plug, jack, server.                        
+Parts required :- Paper, pen, mini clipboard, standoffs, audio jack, cable clips, super lock tapes, aluminium offset angle, battery case, screws & hardware, AA batteries, rubber feet, aluminium flat board, audio cables, power plug, jack, server.
+
+![diy2.1](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/issues/12#issue-362950748)                        
   
+
 ## Components (or) sub-components of the existing products
 
 •	Arduino: Arduino is an open-source electronics platform based on easy-to-use hardware and software. Arduino boards are able to read inputs - light on a sensor, a finger on a button, or a Twitter message - and turn it into an output - activating a motor, turning on an LED, publishing something online. We can tell your board what to do by sending a set of instructions to the microcontroller on the board. To do so we use the Arduino programming language (based on Wiring), and the Arduino Software (IDE), based on Processing.
