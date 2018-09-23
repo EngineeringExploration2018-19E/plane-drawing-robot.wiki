@@ -55,6 +55,7 @@ different drawing robots (fig 1.1) – mScara, mCar, mspider, mEggbot. The kit c
 
 mSpider: mSpider is a drawing robot which can draw pictures on a wall or a white board. Two stepper motors control the movement of mSpider through strings.
 
+![mspider](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/issues/9#issue-362950371)
 
 
 2.Polarbot     :  A pair of steppermotors that pull a pen around on a pair of string.(fig 1.2)
@@ -73,6 +74,9 @@ DIY PROJECT
            Plastic sleeves, nuts, metal screws, stepper motors(1.8`), clamps, cables, micro servo                              
            motors, gears, rubber sleeves, power adaptor, circuit board ,stepper motor driver            
            circuit , main control board.
+
+
+
 
 2.	http://www.youtube.com/watch?v=9gvkEeRP8Yk
 
