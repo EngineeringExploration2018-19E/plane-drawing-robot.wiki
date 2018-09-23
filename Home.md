@@ -107,6 +107,8 @@ Parts required :- Paper, pen, mini clipboard, standoffs, audio jack, cable clips
 
 •	DC Motors and Stepper Motors: A DC motor is any class of rotatory electrical machine that converts direct current electrical energy into mechanical energy. A DC motor’s speed can be controlled over wide range ,using either a variable supply voltage or by changing the current in its field windings.
 
+![dc motor](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/issues/15#issue-362951092)
+
 
 A Stepper Motor or a Step Motor is a brushless DC electric motor that divides a full rotation into a number of equal steps.
 
