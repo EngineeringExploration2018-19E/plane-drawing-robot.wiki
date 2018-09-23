@@ -112,6 +112,9 @@ Parts required :- Paper, pen, mini clipboard, standoffs, audio jack, cable clips
 
 A Stepper Motor or a Step Motor is a brushless DC electric motor that divides a full rotation into a number of equal steps.
 
+![stepper motor](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/issues/16#issue-362951206)
+
+
 •	Plastic Gears: Plastic Gears are made up of materials such as polyacetal(POM) and MC Nylon which is a polyimide resin. They serve to keep the turning or rotation of two axes together.
 
 •	Pulleys: A pulley is a wheel or an axle or shaft that is designed to support the movement and change of direction of a taut cable or belt, or transfer of power between the shaft and cable or belt.
