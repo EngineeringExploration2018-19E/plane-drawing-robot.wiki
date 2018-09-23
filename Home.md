@@ -132,6 +132,9 @@ A Stepper Motor or a Step Motor is a brushless DC electric motor that divides a 
 
 •	Electronic Modules: Electronic Modules are used for integrated transmission controls for all automatic transmission types. The electronic module consolidates the electronic components of the transmission control into one unit.
 
+![electric modules](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/issues/20#issue-362951554)
+
+
 •	Wires and Wheels: Wires are used to bear mechanical loads or electricity and telecommunication signals. A wheel provides speed, accuracy , direction, movement and stability to robot.
 
 •	Sensors: Sensors are used to estimate a robot’s condition and environment. These signals are passed to a controller to enable appropriate behaviour. Robots require extensive information about their environment in order to function effectively and sensors serve this purpose.
