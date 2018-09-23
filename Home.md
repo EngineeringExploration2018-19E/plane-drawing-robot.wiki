@@ -201,6 +201,62 @@ A Stepper Motor or a Step Motor is a brushless DC electric motor that divides a 
 
 ### Prioritize the Identified Objectives
 
+![table1.3](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/issues/26#issue-362956868)
+
+### Rank Design Objectives
+
+1.Automated
+
+
+2.Efficient
+
+
+3.User friendly
+
+### Problem Definition
+
+ Design drawbot which draws the given pattern of lines on a paper. The device should be controlled through Bluetooth. The robot should be portable, efficient & automated. The device should be user friendly & the cost should not exceed Rs4000 and the device should not weigh more than 3kg.The device should draw with the help of a pen. The end of the project should be indicated with a beep sound.
+
+### References
+
+[1]   Contempo views for hands on robot creation. Retrieved from      https://www.contempoviews.com/products/mdrawbot-kit
+
+
+[2]  Mike Cook. (Dec 12, 2016). An attempt at a polar co-ornate drawing bot. Retrieved from https://www.youtube.com/watch?v=DwsK3iiLwIU
+
+
+[3] Creative Shawn. (Jul 27, 2012). Retrieved from https://www.youtube.com/watch?v=i_QQBF8Wbm0
+
+
+[4] (Nov 25, 2014). Retrieved from https://www.youtube.com/watch?v=oNKk4Qm4o4A
+
+
+[5] Robot Domestici. How to make drawbots. Retrieved from https://www.robot-domestici.it/joomla/home/makeblock-mdrawbot-kit
+
+
+[6] Makeblock. Referred from https://www.kickstarter.com/projects/makeblock/mdrawbot-4-in-1-drawing-robot
+
+
+[7]  https://www.kickstarter.com/projects/makeblock/mdrawbot-4-in-1-drawing-robot
+
+
+[8] https://www.youtube.com/Watch?v=6mUbgUKCEpc :- How to make mdrawbot and the tools used for it.
+
+
+[9] http://www.youtube.com/watch?v=9gvkEeRP8Yk :- The TRS drawbot works by using the power from the audio output of your phone, computer or any another device to control the servo’s position
+
+
+[10] SparkFun electronics. What is Arduino. Retrieved from https://learn.sparkfun.com/tutorials/what-is-an-arduino
+
+
+
+
+
+
+
+
+
+
 
 
 
