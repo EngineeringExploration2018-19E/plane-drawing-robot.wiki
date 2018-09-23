@@ -36,6 +36,15 @@ The mechanism for a drawbot can be anything from a simple device that holds a pe
 
 ![artbot](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/issues/4#issue-362948819)
 
+![waterbot](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/issues/5#issue-362949115)
+
+## Here Are Some Existing Solutions 
+
+1.	mDrawbot :  A four in one drawing robot that can be assembled into 4                    
+different drawing robots (fig 1.1) – mScara, mCar, mspider, mEggbot. The kit consists of Makeblock parts and a also a powerful software named mDraw designed to control these robots. mDrawbot contains over 60 components.
+
+
+
 
 
 
