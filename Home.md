@@ -22,11 +22,14 @@ TEAM MEMBERS:
 Development in the field of technology led to the evolution of automated robots. Various automated devices have been developed in recent times, one such innovation is a drawbot.
 
 
-        A drawbot is what it sounds like, a computer controlled machine that draws. The mechanism for a drawbot can be anything from a simple device that holds a pen and rotates with the help of motor, to one with computer controlled device that could precisely translate and render a digital image on the paper.
+        A drawbot is what it sounds like, a computer controlled machine that draws. 
+
+The mechanism for a drawbot can be anything from a simple device that holds a pen and rotates with the help of motor, to one with computer controlled device that could precisely translate and render a digital image on the paper.
+
 
 ## Existing Solutions For Our Project
 
-![Mdrawbot](https://www.contempoviews.com/products/mdrawbot-kit)
+![mdrawbot](https://drive.google.com/open?id=13s-7bY4PJtW1M8rxT8OXLBAqMVGICRPp)
 
 
 
