@@ -55,3 +55,8 @@
 
 
 ![](![functional structure](https://user-images.githubusercontent.com/42576099/45930494-a6cc6e00-bf7e-11e8-947e-0b0b31777258.png))
+
+![](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/blob/master/Clustering%20of%20functions.png)
+
+
+![](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/blob/master/Component%20hireachy.png)
