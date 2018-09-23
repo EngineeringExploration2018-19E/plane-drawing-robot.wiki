@@ -47,6 +47,10 @@ different drawing robots (fig 1.1) – mScara, mCar, mspider, mEggbot. The kit c
 
 	mScara: mScara is a SCARA (Selective Compliance Articulated Robot arm) driven by stepper motor. If a pen is installed on mScara, it can draw pictures on flat surfaces. If the pen is replaced with a laser diode, it can turn into a desktop laser engraver.
 
+![mscara](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/issues/7#issue-362949971)
+
+	mCar: mCar is a three wheeler robot-car. It contains two stepper motor drive wheels and a ball caster wheel. It can draw its own movement tracks on a surface.
+
 
 
 
