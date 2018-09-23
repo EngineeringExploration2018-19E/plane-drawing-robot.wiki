@@ -94,6 +94,8 @@ Parts required :- Paper, pen, mini clipboard, standoffs, audio jack, cable clips
 
 ![diy2.1](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/issues/12#issue-362950748)                        
   
+![diy2.2](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/issues/13#issue-362950879)
+
 
 ## Components (or) sub-components of the existing products
 
