@@ -29,9 +29,8 @@ The mechanism for a drawbot can be anything from a simple device that holds a pe
 
 ## Existing Solutions For Our Project
 
-![mdrawbot](https://drive.google.com/open?id=13s-7bY4PJtW1M8rxT8OXLBAqMVGICRPp)
 
-
+![mdrawbot](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/issues/2#issue-362944775)
 
 
 
