@@ -51,6 +51,70 @@ different drawing robots (fig 1.1) – mScara, mCar, mspider, mEggbot. The kit c
 
 	mCar: mCar is a three wheeler robot-car. It contains two stepper motor drive wheels and a ball caster wheel. It can draw its own movement tracks on a surface.
 
+![mcar](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/issues/8#issue-362950159)
+
+mSpider: mSpider is a drawing robot which can draw pictures on a wall or a white board. Two stepper motors control the movement of mSpider through strings.
+
+
+
+2.Polarbot     :  A pair of steppermotors that pull a pen around on a pair of string.(fig 1.2)
+
+
+3.Artbot         :  Resemble cars with pens attached to them & drive around making shapes on a big sheet of paper.(fig 1.3)
+
+
+4.Waterbots:  Artbot that uses x,y plotter setup to draw with a water colour. (fig 1.4). The Carriage consists of two pieces of metal. The centre block of aluminium is CNC milled, houses crossed linear roller bearings, wrapped around that is laser-cut and forms aluminium part that mounts the brush-lift motor, cable guide and flexure stage.
+
+DIY PROJECT
+1.	https://www.youtube.com/Watch?v=6mUbgUKCEpc
+           Metal structures (aluminium-light weight) (robot body)
+           Needs mdraw software need to run this robot
+           Screwdriver
+           Plastic sleeves, nuts, metal screws, stepper motors(1.8`), clamps, cables, micro servo                              
+           motors, gears, rubber sleeves, power adaptor, circuit board ,stepper motor driver            
+           circuit , main control board.
+
+2.	http://www.youtube.com/watch?v=9gvkEeRP8Yk
+
+
+Principle:- It is controlled by any device with headphone jack.
+
+
+TRS drawbot :- Tip(left), Ring (right), sleeve(ground).
+
+
+This 3 wired protocol is all the we need to drive the drawbot.
+
+
+Parts required :- Paper, pen, mini clipboard, standoffs, audio jack, cable clips, super lock tapes, aluminium offset angle, battery case, screws & hardware, AA batteries, rubber feet, aluminium flat board, audio cables, power plug, jack, server.                        
+  
+## Components (or) sub-components of the existing products
+
+•	Arduino: Arduino is an open-source electronics platform based on easy-to-use hardware and software. Arduino boards are able to read inputs - light on a sensor, a finger on a button, or a Twitter message - and turn it into an output - activating a motor, turning on an LED, publishing something online. We can tell your board what to do by sending a set of instructions to the microcontroller on the board. To do so we use the Arduino programming language (based on Wiring), and the Arduino Software (IDE), based on Processing.
+
+•	DC Motors and Stepper Motors: A DC motor is any class of rotatory electrical machine that converts direct current electrical energy into mechanical energy. A DC motor’s speed can be controlled over wide range ,using either a variable supply voltage or by changing the current in its field windings.
+
+
+A Stepper Motor or a Step Motor is a brushless DC electric motor that divides a full rotation into a number of equal steps.
+
+•	Plastic Gears: Plastic Gears are made up of materials such as polyacetal(POM) and MC Nylon which is a polyimide resin. They serve to keep the turning or rotation of two axes together.
+
+•	Pulleys: A pulley is a wheel or an axle or shaft that is designed to support the movement and change of direction of a taut cable or belt, or transfer of power between the shaft and cable or belt.
+
+•	Micro Servo (Pen Control System): A Servomotor is a rotatory actuator or linear actuator that allows precise control of angular or linear position, velocity and acceleration. The servo circuitry is built right inside the motor unit and has a positionable shaft, which actually is fit with a gear. 
+       
+•	Electronic Modules: Electronic Modules are used for integrated transmission controls for all automatic transmission types. The electronic module consolidates the electronic components of the transmission control into one unit.
+
+•	Wires and Wheels: Wires are used to bear mechanical loads or electricity and telecommunication signals. A wheel provides speed, accuracy , direction, movement and stability to robot.
+
+•	Sensors: Sensors are used to estimate a robot’s condition and environment. These signals are passed to a controller to enable appropriate behaviour. Robots require extensive information about their environment in order to function effectively and sensors serve this purpose.
+
+
+
+
+
+
+
 
 
 
