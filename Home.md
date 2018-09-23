@@ -43,7 +43,9 @@ The mechanism for a drawbot can be anything from a simple device that holds a pe
 1.	mDrawbot :  A four in one drawing robot that can be assembled into 4                    
 different drawing robots (fig 1.1) – mScara, mCar, mspider, mEggbot. The kit consists of Makeblock parts and a also a powerful software named mDraw designed to control these robots. mDrawbot contains over 60 components.
 
+![components](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/issues/6#issue-362949708)
 
+	mScara: mScara is a SCARA (Selective Compliance Articulated Robot arm) driven by stepper motor. If a pen is installed on mScara, it can draw pictures on flat surfaces. If the pen is replaced with a laser diode, it can turn into a desktop laser engraver.
 
 
 
