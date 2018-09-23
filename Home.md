@@ -144,6 +144,8 @@ A Stepper Motor or a Step Motor is a brushless DC electric motor that divides a 
 
 •	Sensors: Sensors are used to estimate a robot’s condition and environment. These signals are passed to a controller to enable appropriate behaviour. Robots require extensive information about their environment in order to function effectively and sensors serve this purpose.
 
+![sensors](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/issues/23#issue-362951876)
+
 
 
 
