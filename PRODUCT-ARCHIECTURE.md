@@ -50,3 +50,5 @@
 |       4.      |Ease of use     | 0         |As compared to the Datum both are equally Automated,User Friendly,Portable.|             
 |               |Protablity      | 0         |As compared to the Datum both are equally Automated,User Friendly,Portable.|    
 |               |Use of STD parts|-7         |More use of Ordinary components & less of STD.                             |
+
+![](![functional structure](https://user-images.githubusercontent.com/42576099/45930494-a6cc6e00-bf7e-11e8-947e-0b0b31777258.png))
