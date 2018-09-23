@@ -75,7 +75,7 @@ DIY PROJECT
            motors, gears, rubber sleeves, power adaptor, circuit board ,stepper motor driver            
            circuit , main control board.
 
-
+![diy1](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/issues/10#issue-362950536)
 
 
 2.	http://www.youtube.com/watch?v=9gvkEeRP8Yk
