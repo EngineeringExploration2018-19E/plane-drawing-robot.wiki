@@ -117,6 +117,9 @@ A Stepper Motor or a Step Motor is a brushless DC electric motor that divides a 
 
 •	Plastic Gears: Plastic Gears are made up of materials such as polyacetal(POM) and MC Nylon which is a polyimide resin. They serve to keep the turning or rotation of two axes together.
 
+![gears](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/issues/17#issue-362951318)
+
+
 •	Pulleys: A pulley is a wheel or an axle or shaft that is designed to support the movement and change of direction of a taut cable or belt, or transfer of power between the shaft and cable or belt.
 
 •	Micro Servo (Pen Control System): A Servomotor is a rotatory actuator or linear actuator that allows precise control of angular or linear position, velocity and acceleration. The servo circuitry is built right inside the motor unit and has a positionable shaft, which actually is fit with a gear. 
