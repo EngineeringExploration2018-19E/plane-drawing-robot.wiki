@@ -146,6 +146,10 @@ A Stepper Motor or a Step Motor is a brushless DC electric motor that divides a 
 
 ![sensors](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/issues/23#issue-362951876)
 
+## COST ESTIMATION OF OUR PROJECT
+
+
+
 
 
 
