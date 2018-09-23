@@ -148,6 +148,53 @@ A Stepper Motor or a Step Motor is a brushless DC electric motor that divides a 
 
 ## COST ESTIMATION OF OUR PROJECT
 
+![table1.0](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/issues/24#issue-362956750)
+
+## Problem Definition:
+
+### Identified Objectives
+
+1.What are the design’s to be made?
+
+
+2.what should be the cost of the robot?
+
+
+3.Should the robot  be portable?
+
+### 
+Identified Constraints
+
+1.What should be the weight of the robot?
+
+
+2.What should be the size of the robot?
+
+
+3.How much time to complete the design?
+
+### Identified Functions
+
+1.How should the device interact with the users?
+
+
+2.By what sources should the device run?
+
+
+3.How should the end of the process be indicated?
+
+
+4.Working of the robot must be aligined with computer or without computer?
+
+### Information Obtained Through Basic Research And Customer Interaction
+
+
+
+
+
+
+
+
 
 
 
