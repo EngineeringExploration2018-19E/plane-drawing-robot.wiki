@@ -162,8 +162,7 @@ A Stepper Motor or a Step Motor is a brushless DC electric motor that divides a 
 
 3.Should the robot  be portable?
 
-### 
-Identified Constraints
+### Identified constraints
 
 1.What should be the weight of the robot?
 
@@ -187,6 +186,24 @@ Identified Constraints
 4.Working of the robot must be aligined with computer or without computer?
 
 ### Information Obtained Through Basic Research And Customer Interaction
+
+![table1.1](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/issues/25#issue-362956797)
+
+### List of design objectives
+
+1.	Device should be efficient and affordable
+
+
+2.	Device should be safe and automated
+
+
+3.	Device should be user friendly
+
+### Prioritize the Identified Objectives
+
+
+
+
 
 
 
