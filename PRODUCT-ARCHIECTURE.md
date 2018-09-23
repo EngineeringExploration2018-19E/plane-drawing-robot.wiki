@@ -49,6 +49,4 @@
 |               |Automated       | 0         |As compared to datum both are equally automated.                           |    
 |       4.      |Ease of use     | 0         |As compared to the Datum both are equally Automated,User Friendly,Portable.|             
 |               |Protablity      | 0         |As compared to the Datum both are equally Automated,User Friendly,Portable.|    
-|               |Use of STD parts|-7         |More use of Ordinary components & less of STD.                             | 
-
-![Creation of function](C:\Users\SONY\Pictures)
+|               |Use of STD parts|-7         |More use of Ordinary components & less of STD.                             |
