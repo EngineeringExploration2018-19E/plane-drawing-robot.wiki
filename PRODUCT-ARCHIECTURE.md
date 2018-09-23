@@ -1,0 +1,54 @@
+## Identified & Prioritised Objective
+1)	Automated
+2)	Ease Of Use
+3)	Portability
+4)	Use Of Std Parts
+
+
+## Assign Weightage
+1)	Automated – 9
+2)	Ease Of Use – 8
+3)	Portability – 6
+4)	Use Of STD Parts – 7
+## PUGH  Chart :
+|    Objectives    | Concept 1 | Concept 2 | Concept 3 | Concept 4 |
+|------------------|-----------|-----------|-----------|-----------|
+| Automated        |   0       | Datum     |   0       |    0      |
+| Ease of use      |  ++       | Datum     |     -     |    0      |
+| Protablity       |   0       | Datum     |   -       |    0      |
+|Use of STD parts  |   -       | Datum     |   +       |    0      |
+| +Score           |  16       |  N/A      |    7      |    0      |
+| -Score           |   7       |  N/A      |   14      |    7      |
+| Total            |   9       |  N/A      |    -7     |   -7      |
+
+## Justification
+|   Design Idea NO | Objective      |Score given| Justification|
+|------------------|----------------|-----------|--------------------------------------------------------|
+|                  |Automated       | 0         |As compared to datum both are equally automated.        |    
+|       1.         |Ease of use     | 16        |It is more user friendly because of not much complexity.|               
+|                  |Protablity      |    0      |As compared to datum both are equally portable.         |    
+|                  |Use of STD parts| -7        |Not much use of STD parts.                              |  
+
+
+|   Design Idea NO | Objective      |Score given| Justification|
+|------------------|----------------|-----------|--------------|
+|                  |Automated       |N/A        |              |    
+|       2.         |Ease of use     |N/A        |DATUM         |               
+|                  |Protablity      |N/A        |              |    
+|                  |Use of STD parts|N/A        |              | 
+
+|   Design Idea NO | Objective      |Score given|     Justification                                      |
+|------------------|----------------|-----------|--------------------------------------------------------|
+|                  |Automated       | 0         |As compared to datum both are equally automated.        |    
+|       3.         |Ease of use     |-8         |Complex size makes it a bit uncomfortable.              |               
+|                  |Protablity      |-6         |It has much weight when compared to Datum.              |    
+|                  |Use of STD parts| 7         |Use of STD thing Strings and Beams.                     |  
+
+|Design Idea NO | Objective      |Score given|                        Justification                                      |
+|---------------|----------------|-----------|---------------------------------------------------------------------------|
+|               |Automated       | 0         |As compared to datum both are equally automated.                           |    
+|       4.      |Ease of use     | 0         |As compared to the Datum both are equally Automated,User Friendly,Portable.|             
+|               |Protablity      | 0         |As compared to the Datum both are equally Automated,User Friendly,Portable.|    
+|               |Use of STD parts|-7         |More use of Ordinary components & less of STD.                             | 
+
+![Creation of function](C:\Users\SONY\Pictures)
