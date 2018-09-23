@@ -126,7 +126,10 @@ A Stepper Motor or a Step Motor is a brushless DC electric motor that divides a 
 
 
 •	Micro Servo (Pen Control System): A Servomotor is a rotatory actuator or linear actuator that allows precise control of angular or linear position, velocity and acceleration. The servo circuitry is built right inside the motor unit and has a positionable shaft, which actually is fit with a gear. 
-       
+
+![servomotor](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/issues/19#issue-362951448)
+
+
 •	Electronic Modules: Electronic Modules are used for integrated transmission controls for all automatic transmission types. The electronic module consolidates the electronic components of the transmission control into one unit.
 
 •	Wires and Wheels: Wires are used to bear mechanical loads or electricity and telecommunication signals. A wheel provides speed, accuracy , direction, movement and stability to robot.
