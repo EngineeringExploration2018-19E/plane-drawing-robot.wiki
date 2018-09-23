@@ -34,6 +34,9 @@ The mechanism for a drawbot can be anything from a simple device that holds a pe
 
 ![polarbot](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/issues/3#issue-362945658)
 
+![artbot](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/issues/4#issue-362948819)
+
+
 
 
 
