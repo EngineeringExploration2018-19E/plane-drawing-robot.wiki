@@ -1,0 +1,3 @@
+## Problem Definition
+
+We need to design drawbot which draws the given pattern of lines on a paper. The device should be controlled through Bluetooth. The robot should be portable, efficient & automated. The device should be user friendly & the cost should not exceed Rs4000 and the device should not weigh more than 3kg.The device should draw with the help of a pen. The end of the project should be indicated with a beep sound.
