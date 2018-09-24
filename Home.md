@@ -32,7 +32,7 @@ The mechanism for a drawbot can be anything from a simple device that holds a pe
 
 ![mdrawbot](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/blob/master/mdrawbot.png?raw=true)
 
-                                                           Fig 1.1 mDrawbot  [1]                                    
+ Fig 1.1 mDrawbot  [1]                                    
 
 ### Polarbot
 
@@ -45,7 +45,7 @@ The mechanism for a drawbot can be anything from a simple device that holds a pe
 
 ![artbot](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/blob/master/artbot_new.png?raw=true)
 
-                              Fig 1.3 Artbot   [3]                                                                              
+  Fig 1.3 Artbot   [3]                                                                              
 
 ### Waterbot
 ![waterbot](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/blob/master/waterbot_new.png?raw=true)
