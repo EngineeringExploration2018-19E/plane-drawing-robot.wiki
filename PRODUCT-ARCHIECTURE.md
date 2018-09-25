@@ -58,5 +58,35 @@
 
 ![](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/blob/master/Clustering%20of%20functions.png)
 
+### List of subsystem.
+1. On and Off system
+
+2. Data exchange or communication system
+
+3. Paper handling system
+
+### Interactions between subsystems
+
+| User Initiation |           | Control System | Loading Resources |
+|-------------------|------------|-------------------------------|------------------------|
+|                   | Material | 1 | 1 |
+|                   | Data | 0 | 0 |
+|                   | Energy | 0 | 0 |
+|                   | Spatial | 0 | 1 |
+
+| Control System |           | User Initiation | Loading Resources |
+|-------------------|------------|-------------------------------|------------------------|
+|                   | Material | 1 | 1 |
+|                   | Data | 1 | 1 |
+|                   | Energy | 0 | 1 |
+|                   | Spatial | 1 | 1 |
+
+| Loading Resources |           | User Initiation | Control System |
+|-------------------|------------|-------------------------------|------------------------|
+|                   | Material | 1 | 1 |
+|                   | Data | 1 | 0 |
+|                   | Energy | 1 | 1 |
+|                   | Spatial | 0 | 1 |
+
 
 ![](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/blob/master/Component%20hireachy.png)
